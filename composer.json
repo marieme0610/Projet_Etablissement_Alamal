@@ -1,0 +1,15 @@
+{
+    "name": "marieme/projet_gestion_etablissement",
+    "authors": [
+        {
+            "name": "mariemeNDG",
+            "email": "ndeyemariemesarrndong06@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
